@@ -1,0 +1,14 @@
+# Credenciales y archivos privados de edición
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.decrypted.*
+*-private.html
+*-shell.html
+private/
+tmp/
+node_modules/
+.DS_Store
+Thumbs.db
